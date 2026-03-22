@@ -1,0 +1,16 @@
+# GrapeAutoFeed Configuration
+# Default state for new players / Estado por defecto para nuevos jugadores
+default-active: false
+
+# Global server-wide toggle / Interruptor global del servidor
+global-system-enabled: true
+
+# Items that CANNOT be consumed automatically by default
+# Items que NO se consumen automáticamente por defecto
+default-blacklist:
+  - ENCHANTED_GOLDEN_APPLE
+  - GOLDEN_APPLE
+  - ROTTEN_FLESH
+  - POISONOUS_POTATO
+  - CHICKEN
+  - SUSPICIOUS_STEW
