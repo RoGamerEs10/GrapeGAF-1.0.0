@@ -1,0 +1,11 @@
+name: GrapeAutoFeed
+version: '1.0'
+main: GrapeStudios.gaf.GrapeAutoFeed.GrapeAutoFeed
+api-version: '1.21'
+authors: [ GrapeStudios (RoGamerES10) ]
+
+commands:
+  gaf:
+    description: Main command for GrapeAutoFeed.
+    usage: /<command> [help|autofeed|blacklist|autofeedglobal|globalblacklist]
+    permission: grape.autofeed.use
